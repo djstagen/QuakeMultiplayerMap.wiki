@@ -2,9 +2,9 @@
 
 
 ***
-*Item1 [Project Manifesto]()
-*Item2 Process Journal
-     *Part1 yes
+*Item 1 [Project Manifesto]()
+*Item 2 Process Journal
+     *Part 1a yes
 
 * Item 1
 * Item 2
